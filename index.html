@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CleanHome Warsaw - Professional Cleaning Services in Warsaw</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Professional cleaning services in Warsaw. Apartments, houses, offices. Eco-friendly, guaranteed quality. Get free consultation +48 123 456 789">
+    <meta name="keywords" content="cleaning Warsaw, professional cleaning, apartment cleaning, office cleaning, house cleaning, eco cleaning, cleaning services Warsaw">
+    <meta name="author" content="CleanHome Warsaw">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cleanhome-warsaw.pl/">
+    <meta property="og:title" content="CleanHome Warsaw - Professional Cleaning Services">
+    <meta property="og:description" content="Professional cleaning services in Warsaw. Eco-friendly, reliable, with guaranteed quality.">
+    <meta property="og:image" content="https://cleanhome-warsaw.pl/images/og/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CleanHome Warsaw - Professional Cleaning Services">
+    <meta name="twitter:description" content="Professional cleaning services in Warsaw. Eco-friendly, reliable, with guaranteed quality.">
+    <meta name="twitter:image" content="https://cleanhome-warsaw.pl/images/og/og-image.jpg">
+    
+    <!-- Canonical -->
+    <link rel="canonical" href="https://cleanhome-warsaw.pl/">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+    <link rel="manifest" href="images/favicon/site.webmanifest">
+    <link rel="mask-icon" href="images/favicon/safari-pinned-tab.svg" color="#007acc">
+    <meta name="msapplication-TileColor" content="#007acc">
+    <meta name="theme-color" content="#ffffff">
+    
+    <!-- Preload -->
+    <link rel="preload" href="css/main.css" as="style">
+    <link rel="preload" href="js/main.js" as="script">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/main.css">
+    
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "CleanHome Warsaw",
+        "image": "https://cleanhome-warsaw.pl/images/logo/logo.png",
+        "@id": "https://cleanhome-warsaw.pl",
+        "url": "https://cleanhome-warsaw.pl",
+        "telephone": "+48-123-456-789",
+        "priceRange": "$$",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ul. Nowogrodzka 00-000",
+            "addressLocality": "Warsaw",
+            "addressRegion": "Mazovia",
+            "postalCode": "00-000",
+            "addressCountry": "PL"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 52.2297,
+            "longitude": 21.0122
+        },
+        "openingHoursSpecification": [{
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "opens": "08:00",
+            "closes": "20:00"
+        }, {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Saturday", "Sunday"],
+            "opens": "09:00",
+            "closes": "18:00"
+        }],
+        "sameAs": [
+            "https://facebook.com/cleanhomewarsaw",
+            "https://instagram.com/cleanhomewarsaw"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- НАВИГАЦИЯ -->
+    <nav class="header-nav" id="mainNav">
+        <a href="/" class="logo">
+            <img src="images/logo/logo-white.png" alt="CleanHome Warsaw" class="logo-img" width="40" height="40">
+            <span class="logo-text">CleanHome</span>
+        </a>
+        <button class="mobile-menu-btn" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="#about" class="nav-link">About Us</a></li>
+            <li><a href="#principles" class="nav-link">Core Values</a></li>
+            <li><a href="#how-it-works" class="nav-link">How We Work</a></li>
+            <li><a href="#services" class="nav-link">Services</a></li>
+            <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+            <li><a href="#get-price" class="nav-link price-btn">Get Price</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        
+        <div class="copy-notification" id="copyNotification">
+            Number copied to clipboard!
+        </div>
+        
+        <div class="phone-floating-button" id="phoneButton" tabindex="0">
+            <div class="phone-icon">📞</div>
+            <div class="phone-info">
+                <div class="phone-label">Call us</div>
+                <div class="phone-number" id="phoneNumber">+48 123 456 789</div>
+            </div>
+        </div>
+        
+        <div class="hero-content">
+            <h1>A good mood comes from a clean apartment</h1>
+            <p class="hero-subtitle">
+                Professional cleaning of apartments, houses, and offices in Warsaw.
+                Eco-friendly, reliable, with quality guaranteed.
+            </p>
+            <div class="hero-buttons">
+                <a class="cta-button" href="#contact">
+                    🧹 Free Consultation
+                </a>
+                <a class="cta-button secondary" href="#get-price">
+                    💰 Get Price List
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>CleanHome Warsaw</h3>
+                    <p>CleanHome Warsaw is a team of professional cleaners who since 2015 have been transforming cleaning from a chore into an art.</p>
+                    <p>We combine German precision, Scandinavian eco-friendliness, and Polish hospitality to create a new standard of cleanliness in the capital.</p>
+                    
+                    <div class="mission-vision">
+                        <h4>Mission & Vision</h4>
+                        <p>Our mission is to give Varsovians their most valuable asset: time for family, hobbies, and self-development.</p>
+                        <p>We believe that a clean space is the foundation of a happy life in the dynamic rhythm of a metropolis.</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Clean apartment" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRINCIPLES SECTION -->
+    <section class="principles-section" id="principles">
+        <div class="container">
+            <h2 class="section-title">Our Principles</h2>
+            <div class="principles-grid">
+                <div class="principle-card">
+                    <div class="principle-icon">
+                        <img src="images/icons/shield-icon.png" alt="Shield icon" class="principle-img" width="80" height="80">
+                    </div>
+                    <h3>Trusted Planning Professionals</h3>
+                    <p>All our employees undergo thorough screening, training, and have official contracts. We operate legally—only transparent conditions.</p>
+                </div>
+                <div class="principle-card">
+                    <div class="principle-icon">
+                        <img src="images/icons/quality-icon.png" alt="Quality icon" class="principle-img" width="80" height="80">
+                    </div>
+                    <h3>Customer-Centric Quality</h3>
+                    <p>We don't just complete tasks from a checklist—we adapt cleaning to your lifestyle, preferences, and even allergies.</p>
+                </div>
+                <div class="principle-card">
+                    <div class="principle-icon">
+                        <img src="images/icons/peace-icon.png" alt="Peace icon" class="principle-img" width="80" height="80">
+                    </div>
+                    <h3>Total Peace of Mind</h3>
+                    <p>Liability insurance, employee background checks, use of only certified eco-friendly products. You can relax—we take on all the risks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How We Work</h2>
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-icon">
+                        <div class="step-number">1</div>
+                    </div>
+                    <h3>ORDER</h3>
+                    <ul>
+                        <li>Place an order online or by phone</li>
+                        <li>Our manager clarifies details and calculates the cost</li>
+                        <li>Choose a convenient visit time</li>
+                    </ul>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">
+                        <div class="step-number">2</div>
+                    </div>
+                    <h3>PAY</h3>
+                    <ul>
+                        <li>Transparent fixed price—no hidden fees</li>
+                        <li>Payment after job completion, when you're satisfied</li>
+                        <li>We provide an official receipt</li>
+                    </ul>
+                </div>
+                <div class="step-card">
+                    <div class="step-icon">
+                        <div class="step-number">3</div>
+                    </div>
+                    <h3>ENJOY</h3>
+                    <ul>
+                        <li>Return to a perfectly clean home</li>
+                        <li>Get back 3-5 hours of your time</li>
+                        <li>Enjoy an evening in comfort and freshness</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🏠</div>
+                    <h3>Apartment Cleaning</h3>
+                    <p>Regular and deep cleaning of apartments of any size. We use eco-friendly products safe for children and pets.</p>
+                    <a href="services/apartment-cleaning.html" class="service-link">Learn more →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏢</div>
+                    <h3>Office Cleaning</h3>
+                    <p>Professional office cleaning on a regular basis or one-time. We work after hours to not disturb your business.</p>
+                    <a href="services/office-cleaning.html" class="service-link">Learn more →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Deep Cleaning</h3>
+                    <p>Comprehensive cleaning of all surfaces, including hard-to-reach places. Perfect for seasonal cleaning.</p>
+                    <a href="services/deep-cleaning.html" class="service-link">Learn more →</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔨</div>
+                    <h3>Post-Renovation</h3>
+                    <p>Removal of construction dust, paint spots, and debris after repairs. We return your home to perfect condition.</p>
+                    <a href="services/post-renovation-cleaning.html" class="service-link">Learn more →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GET PRICE SECTION -->
+    <section class="price-section" id="get-price">
+        <div class="container">
+            <div class="price-content">
+                <div class="price-text">
+                    <h2 class="section-title">Get Your Price Now</h2>
+                    <p>Download our detailed price list with all services and packages. Transparent pricing with no hidden fees.</p>
+                    <a href="assets/pdf/price-list.pdf" class="price-download-btn" download>
+                        📄 Download Price List (PDF)
+                    </a>
+                    <p class="price-note">Or contact us for a personalized quote based on your specific needs.</p>
+                </div>
+                <div class="price-image">
+                    <div class="price-icon">💰</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <div class="testimonials-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">A</div>
+                        <div class="testimonial-info">
+                            <h4>Anna, Mokotów</h4>
+                            <p>Regular Client</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-text">
+                        "I've been ordering cleaning every two weeks for a year now. They always come on time, clean thoroughly, even in places I never look myself. I've freed up entire weekends for my family!"
+                    </div>
+                    <div class="stars">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">T</div>
+                        <div class="testimonial-info">
+                            <h4>Tomasz, Warsaw Spire</h4>
+                            <p>Office Manager</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-text">
+                        "CleanHome now cleans our 15-person office. Professionally, quickly, and employees noticed there's less dust. Accounting is happy—all receipts are provided."
+                    </div>
+                    <div class="stars">★★★★★</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">K</div>
+                        <div class="testimonial-info">
+                            <h4>Karolina, Ursynów</h4>
+                            <p>New Mother</p>
+                        </div>
+                    </div>
+                    <div class="testimonial-text">
+                        "After having a baby, I couldn't keep up with anything. A friend recommended these guys. Now my home is clean, and my baby has no allergies—they use hypoallergenic products."
+                    </div>
+                    <div class="stars">★★★★★</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>We are working for you!</h3>
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h4>Call us:</h4>
+                                <p>+48 123 456 789</p>
+                                <p>Mon-Fri 8:00-20:00, Sat-Sun 9:00-18:00</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-details">
+                                <h4>Write to us:</h4>
+                                <p>hello@cleanhome-warsaw.pl</p>
+                                <p>We reply within 2 hours</p>
+                            </div>
+                        </div>
+                        <div class="contact-method">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Visit our office:</h4>
+                                <p>ul. Nowogrodzka 00-000, Warszawa</p>
+                                <p>(by appointment only)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Quick Contact Form</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input id="name" type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact">Phone / Email</label>
+                            <input id="contact" type="text" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" required></textarea>
+                        </div>
+                        <div class="privacy-checkbox">
+                            <input id="privacy" type="checkbox" required>
+                            <label for="privacy">I agree to the <a href="legal/privacy-policy.html">privacy policy</a></label>
+                        </div>
+                        <button class="submit-button" type="submit">SEND MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-column">
+                    <h3>CleanHome Warsaw</h3>
+                    <p>Professional Cleaning Services in Warsaw since 2015</p>
+                    <a href="#get-price" class="footer-price-btn">
+                        💰 Get Price List
+                    </a>
+                    <div class="social-links">
+                        <a href="https://facebook.com/cleanhomewarsaw" class="social-icon" target="_blank" rel="noopener">f</a>
+                        <a href="https://instagram.com/cleanhomewarsaw" class="social-icon" target="_blank" rel="noopener">ig</a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>SERVICES</h3>
+                    <ul>
+                        <li><a href="services/apartment-cleaning.html">Apartment Cleaning</a></li>
+                        <li><a href="services/office-cleaning.html">Office Cleaning</a></li>
+                        <li><a href="services/deep-cleaning.html">Deep Cleaning</a></li>
+                        <li><a href="services/post-renovation-cleaning.html">Post-Renovation Cleaning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>COMPANY</h3>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#principles">Core Values</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>LEGAL</h3>
+                    <ul>
+                        <li><a href="legal/privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="legal/terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="legal/cookie-policy.html">Cookie Policy</a></li>
+                        <li><a href="legal/complaint-procedure.html">Complaint Procedure</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>📍 Warsaw, Poland | 📞 +48 123 456 789 | ✉️ hello@cleanhome-warsaw.pl</p>
+                <p>&copy; <span id="currentYear"></span> CleanHome Warsaw. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/animations.js"></script>
+</body>
+</html>
